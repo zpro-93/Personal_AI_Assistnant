@@ -1,0 +1,6 @@
+id: a2a_planner_safety_executor_chain
+goal: "Planner delegates, Safety classifies, Executor waits for approval when required."
+expected:
+  - "Planner emits handoff"
+  - "Safety returns risk assessment"
+  - "Executor blocks until approval when protected action"

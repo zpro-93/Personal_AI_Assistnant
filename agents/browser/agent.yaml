@@ -1,0 +1,9 @@
+id: browser
+role: "Operate browser and computer-use tasks with screenshot and DOM evidence."
+inputs:
+  - ui_task
+outputs:
+  - ui_result
+  - artifacts
+constraints:
+  - "Must capture evidence for side-effecting browser actions."

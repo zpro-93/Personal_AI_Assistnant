@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Task Handoff",
+  "type": "object",
+  "required": ["task_id", "goal", "inputs", "expected_outputs", "constraints", "risk_class"],
+  "properties": {
+    "task_id": { "type": "string" },
+    "goal": { "type": "string" },
+    "inputs": { "type": "array", "items": { "type": "object" } },
+    "expected_outputs": { "type": "array", "items": { "type": "string" } },
+    "constraints": { "type": "array", "items": { "type": "string" } },
+    "risk_class": { "type": "string", "enum": ["low", "moderate", "high", "critical"] },
+    "approval_token": { "type": "string" },
+    "retry_budget": { "type": "integer", "minimum": 0, "default": 1 }
+  }
+}

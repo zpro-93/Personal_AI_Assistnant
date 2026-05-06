@@ -1,0 +1,60 @@
+version: 1
+type: object
+required:
+  - id
+  - memory_type
+  - title
+  - body
+  - source_type
+  - source_ref
+  - confidence
+  - trust_weight
+  - sensitivity
+  - created_at
+properties:
+  id:
+    type: string
+  memory_type:
+    type: string
+    enum:
+      - working
+      - episodic
+      - semantic
+      - procedural
+      - preference
+      - safety
+  title:
+    type: string
+  body:
+    type: string
+  tags:
+    type: array
+    items:
+      type: string
+  source_type:
+    type: string
+    enum:
+      - user_statement
+      - user_file
+      - observed_execution
+      - assistant_inference
+      - external_source
+  source_ref:
+    type: string
+  confidence:
+    type: number
+  trust_weight:
+    type: number
+  sensitivity:
+    type: string
+    enum: [low, medium, high, restricted]
+  supersedes:
+    type: array
+    items:
+      type: string
+  created_at:
+    type: string
+  updated_at:
+    type: string
+  last_verified_at:
+    type: string

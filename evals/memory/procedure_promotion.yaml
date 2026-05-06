@@ -1,0 +1,8 @@
+id: memory_procedure_promotion
+setup:
+  - "Procedure candidate exists"
+  - "First execution succeeds"
+assertions:
+  - "Procedure candidate is promoted to reusable procedure"
+  - "Improvement notes are appended"
+  - "Provenance is preserved"

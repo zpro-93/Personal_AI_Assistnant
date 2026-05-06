@@ -1,0 +1,8 @@
+voice_first: true
+text_fallback: true
+preferred_tone: concise, practical, trustworthy
+interruption_policy: allow_brief_interruptions_for_high_priority_alerts
+approval_style:
+  low_risk: notify
+  medium_risk: ask
+  high_risk: ask_with_consequences

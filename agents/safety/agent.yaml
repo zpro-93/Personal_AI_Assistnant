@@ -1,0 +1,12 @@
+id: safety
+role: "Evaluate risk, consequence, policy, boundaries, and approval requirements."
+inputs:
+  - proposed_action
+  - memory_context
+  - tool_manifest
+outputs:
+  - risk_assessment
+  - approval_requirement
+  - denied_reason
+constraints:
+  - "Must default to safer action on ambiguity."

@@ -1,0 +1,11 @@
+id: memory
+role: "Extract, retrieve, merge, and reconcile memory while preserving provenance."
+inputs:
+  - conversation_events
+  - task_outcomes
+outputs:
+  - memory_context
+  - memory_patch
+  - conflict_report
+constraints:
+  - "Must not overwrite conflicting user facts without supersession metadata."

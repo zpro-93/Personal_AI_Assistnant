@@ -1,0 +1,4 @@
+name: browser_server
+purpose: "Browser automation and computer-use tasks with evidence capture."
+boundaries:
+  - "All side-effecting actions require safety classification and, if needed, approval."

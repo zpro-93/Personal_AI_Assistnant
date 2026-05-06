@@ -1,0 +1,18 @@
+version: 1
+factors:
+  reversibility: 0.25
+  external_visibility: 0.15
+  financial_impact: 0.15
+  privacy_sensitivity: 0.20
+  blast_radius: 0.15
+  ambiguity: 0.10
+thresholds:
+  low: 0.00
+  moderate: 0.30
+  high: 0.60
+  critical: 0.80
+actions:
+  low: proceed_or_notify
+  moderate: ask_if_side_effecting
+  high: explicit_approval
+  critical: strong_confirmation_and_safety_review

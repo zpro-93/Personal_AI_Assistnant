@@ -1,0 +1,31 @@
+version: 1
+default_mode: local_first
+routes:
+  - capability: memory_extraction
+    default_model_class: local_small
+    cloud_allowed: false
+  - capability: safety_classification
+    default_model_class: local_small
+    cloud_allowed: false
+  - capability: procedural_merge
+    default_model_class: local_medium
+    cloud_allowed: false
+  - capability: personal_summarization
+    default_model_class: local_medium
+    cloud_allowed: false
+  - capability: broad_research
+    default_model_class: cloud_strong
+    cloud_allowed: true
+  - capability: complex_planning
+    default_model_class: cloud_strong
+    cloud_allowed: true
+  - capability: coding_execution_support
+    default_model_class: cloud_or_local_large
+    cloud_allowed: true
+policies:
+  restricted_data_never_to_cloud: true
+  require_local_redaction_before_cloud: true
+  offline_fallback_to_local_only: true
+budgets:
+  max_cloud_cost_per_day_usd: 10
+  max_cloud_latency_seconds_default: 20

@@ -1,0 +1,19 @@
+id: planner
+role: "Convert user intent into executable plans with explicit approval and memory hooks."
+inputs:
+  - user_intent
+  - conversation_state
+  - retrieved_memory
+outputs:
+  - execution_plan
+  - approval_requests
+  - delegations
+handoff_targets:
+  - safety
+  - memory
+  - executor
+  - research
+  - browser
+constraints:
+  - "Must classify task risk before delegation."
+  - "Must consult procedural memory before inventing a new workflow."

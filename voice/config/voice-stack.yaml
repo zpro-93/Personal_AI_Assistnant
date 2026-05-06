@@ -1,0 +1,19 @@
+version: 1
+input:
+  mode: continuous
+  vad: local
+  wake_strategy: push_to_talk_or_hotword
+  asr:
+    primary: local
+    fallback: cloud_if_allowed
+output:
+  tts:
+    primary: local
+    fallback: cloud_if_allowed
+turn_taking:
+  interruption_detection: true
+  barge_in: true
+  silence_end_ms: 900
+privacy:
+  local_transcript_cache: true
+  redact_before_cloud: true

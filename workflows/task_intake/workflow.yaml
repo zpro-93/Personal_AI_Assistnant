@@ -1,0 +1,11 @@
+name: task_intake
+steps:
+  - normalize_input
+  - classify_intent
+  - retrieve_relevant_memory
+  - assess_risk
+  - create_task_or_answer
+  - emit_memory_patch
+success_criteria:
+  - "Task object is created when action is needed."
+  - "Memory patch is proposed when durable information is present."

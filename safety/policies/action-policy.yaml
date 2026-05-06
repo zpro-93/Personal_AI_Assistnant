@@ -1,0 +1,27 @@
+version: 1
+trust_levels:
+  T0: observe_only
+  T1: draft_and_suggest
+  T2: reversible_local_action
+  T3: bounded_online_action
+  T4: narrowly_preapproved_domain_action
+approval_levels:
+  A0: none
+  A1: notify
+  A2: explicit_yes_no
+  A3: explicit_yes_no_with_consequence_summary
+  A4: strong_confirmation_with_delay_or_double_confirm
+protected_actions:
+  - send_message
+  - transfer_money
+  - publish_content
+  - delete_data
+  - overwrite_data
+  - grant_permissions
+  - modify_security_settings
+  - purchase_or_subscribe
+  - legal_or_medical_representation
+defaults:
+  ambiguity_requires_clarification: true
+  irreversible_actions_minimum_approval: A3
+  restricted_data_never_to_cloud: true

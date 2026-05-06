@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Voice Turn",
+  "type": "object",
+  "required": ["turn_id", "captured_at", "modality", "raw_text"],
+  "properties": {
+    "turn_id": { "type": "string" },
+    "captured_at": { "type": "string", "format": "date-time" },
+    "modality": { "type": "string", "enum": ["voice", "text"] },
+    "raw_text": { "type": "string" },
+    "speaker": { "type": "string", "enum": ["user", "assistant"] },
+    "sensitivity": { "type": "string", "enum": ["low", "medium", "high", "restricted"] }
+  }
+}

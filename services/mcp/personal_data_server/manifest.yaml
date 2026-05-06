@@ -1,0 +1,4 @@
+name: personal_data_server
+purpose: "Access calendar, contacts, notes, and other personal data sources."
+boundaries:
+  - "Sensitive sources must be classified before external sharing."

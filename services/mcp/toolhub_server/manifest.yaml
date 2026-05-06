@@ -1,0 +1,4 @@
+name: toolhub_server
+purpose: "Registry and invocation broker for low-level tools."
+boundaries:
+  - "Provides tool execution, not task planning."

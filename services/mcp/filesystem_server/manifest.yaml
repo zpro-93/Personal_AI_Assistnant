@@ -1,0 +1,5 @@
+name: filesystem_server
+purpose: "Bounded file read/write operations over approved roots."
+boundaries:
+  - "Respect protected paths."
+  - "Never expose secrets outside approved policy."

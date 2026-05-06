@@ -1,0 +1,10 @@
+name: procedure_learning
+steps:
+  - capture_user_explanation
+  - extract_ordered_steps
+  - identify_prerequisites_and_approvals
+  - create_procedure_candidate
+  - verify_through_execution
+  - promote_or_revise
+success_criteria:
+  - "A reusable procedure card exists after first successful completion."

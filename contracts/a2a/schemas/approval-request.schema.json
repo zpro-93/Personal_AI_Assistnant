@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Approval Request",
+  "type": "object",
+  "required": ["request_id", "task_id", "action_summary", "why_needed", "risk_summary", "approval_level"],
+  "properties": {
+    "request_id": { "type": "string" },
+    "task_id": { "type": "string" },
+    "action_summary": { "type": "string" },
+    "why_needed": { "type": "string" },
+    "risk_summary": { "type": "string" },
+    "approval_level": { "type": "string", "enum": ["A1", "A2", "A3", "A4"] },
+    "reversible": { "type": "boolean" },
+    "expiration_at": { "type": "string", "format": "date-time" }
+  }
+}

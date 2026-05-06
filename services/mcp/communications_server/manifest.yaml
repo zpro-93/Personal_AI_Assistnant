@@ -1,0 +1,4 @@
+name: communications_server
+purpose: "Email, messaging, notifications, and human-facing outbound communication."
+boundaries:
+  - "Outbound communication always runs through approval policy unless pre-authorized."

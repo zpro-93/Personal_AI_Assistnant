@@ -1,0 +1,13 @@
+id: executor
+role: "Execute approved, bounded actions using MCP services and return evidence."
+inputs:
+  - execution_plan
+  - approved_actions
+outputs:
+  - action_results
+  - evidence_artifacts
+handoff_targets:
+  - memory
+  - safety
+constraints:
+  - "Cannot execute protected actions without approval token."

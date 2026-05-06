@@ -1,0 +1,20 @@
+version: 1
+agents:
+  - id: planner
+    class: planner
+    manifest: agents/planner/agent.yaml
+  - id: executor
+    class: executor
+    manifest: agents/executor/agent.yaml
+  - id: memory
+    class: memory
+    manifest: agents/memory/agent.yaml
+  - id: safety
+    class: safety
+    manifest: agents/safety/agent.yaml
+  - id: research
+    class: research
+    manifest: agents/research/agent.yaml
+  - id: browser
+    class: browser
+    manifest: agents/browser/agent.yaml

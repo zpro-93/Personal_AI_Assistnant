@@ -1,0 +1,12 @@
+name: memory_server
+purpose: "Read, write, retrieve, and reconcile personal memory."
+tools:
+  - name: memory.retrieve
+    input_schema: memory-query.schema.json
+  - name: memory.write_patch
+    input_schema: memory-patch.schema.json
+  - name: memory.resolve_conflict
+    input_schema: conflict-resolution.schema.json
+boundaries:
+  - "Cannot send external communications."
+  - "Cannot bypass sensitivity policy."

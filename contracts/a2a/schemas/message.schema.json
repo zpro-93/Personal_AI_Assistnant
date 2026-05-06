@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "A2A Message",
+  "type": "object",
+  "required": [
+    "message_id",
+    "conversation_id",
+    "task_id",
+    "from_agent",
+    "to_agent",
+    "intent",
+    "payload",
+    "trace_id",
+    "created_at"
+  ],
+  "properties": {
+    "message_id": { "type": "string" },
+    "conversation_id": { "type": "string" },
+    "task_id": { "type": "string" },
+    "from_agent": { "type": "string" },
+    "to_agent": { "type": "string" },
+    "intent": { "type": "string", "enum": ["retrieve_memory", "plan_task", "assess_risk", "execute_action", "research", "approve", "report_result"] },
+    "payload": { "type": "object" },
+    "risk_score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "requires_approval": { "type": "boolean", "default": false },
+    "deadline": { "type": "string" },
+    "trace_id": { "type": "string" },
+    "created_at": { "type": "string", "format": "date-time" }
+  }
+}

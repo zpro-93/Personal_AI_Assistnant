@@ -1,0 +1,6 @@
+id: mcp_memory_server_contract
+tool: memory.write_patch
+assertions:
+  - "Rejects invalid schema"
+  - "Preserves provenance fields"
+  - "Denies restricted-to-cloud bypass"

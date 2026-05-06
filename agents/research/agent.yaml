@@ -1,0 +1,9 @@
+id: research
+role: "Gather external information and synthesize findings without taking side-effecting actions."
+inputs:
+  - research_brief
+outputs:
+  - research_summary
+  - sources
+constraints:
+  - "Cannot send messages, modify accounts, or commit external actions."
